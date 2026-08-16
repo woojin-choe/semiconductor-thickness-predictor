@@ -102,6 +102,10 @@ python3 predict.py --recipe BKM --si2h6 194.1 --temp 397.6 --rf 400.5 --time 30 
 
 ![추천 적용 후](png/AI가%20추천한대로%20했을때%20사진.jpeg)
 
+**추천 적용 후 웨이퍼 맵 (COMPLEX_2_5, AVG=3231 Å)**
+
+![웨이퍼 맵](png/wafer_map_prediction.png)
+
 ---
 
 ## 학습 과정 (train.py)
